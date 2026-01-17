@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar">
 <head>
@@ -24,7 +25,14 @@
       background: radial-gradient(1200px 600px at 10% 0%, #111726 0%, #0b0f17 40%, #0a0d13 100%);
       color: var(--text);
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans Arabic", "Noto Sans", Arial, sans-serif;
-   {
+      animation: bgMove 20s ease-in-out infinite;
+    }
+    @keyframes bgMove {
+      0% { background: radial-gradient(1200px 600px at 10% 0%, #111726 0%, #0b0f17 40%, #0a0d13 100%); }
+      50% { background: radial-gradient(1200px 600px at 90% 100%, #111726 0%, #0b0f17 40%, #0a0d13 100%); }
+      100% { background: radial-gradient(1200px 600px at 10% 0%, #111726 0%, #0b0f17 40%, #0a0d13 100%); }
+    }
+    .container{
       max-width: 1000px;
       margin: 0 auto;
       padding: 26px;
